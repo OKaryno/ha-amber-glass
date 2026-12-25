@@ -1,0 +1,70 @@
+# Amber Glass – a warm, dark liquid glass theme for Home Assistant
+# Location: /config/themes/amber_glass.yaml
+Amber Glass:
+  # Font (SF Pro on Apple devices)
+  ha-font-family-body: "-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Inter', 'Segoe UI', Roboto, sans-serif"
+  primary-font-family: "-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Inter', 'Segoe UI', Roboto, sans-serif"
+  paper-font-common-base_-_font-family: "var(--primary-font-family)"
+
+  # Background: warm light spots that show through the glass
+  primary-background-color: "#14100d"
+  secondary-background-color: "#211a15"
+  lovelace-background: "radial-gradient(circle at 12% 8%, rgba(245, 166, 35, 0.34) 0%, transparent 42%) fixed, radial-gradient(circle at 92% 38%, rgba(196, 92, 58, 0.32) 0%, transparent 45%) fixed, radial-gradient(circle at 25% 92%, rgba(140, 98, 72, 0.42) 0%, transparent 50%) fixed, linear-gradient(180deg, #1d1713 0%, #14100d 55%, #0d0a08 100%) fixed"
+
+  # Cards: liquid glass
+  # Blur: change the blur() value. Transparency: change the last number in rgba().
+  ha-card-background: "linear-gradient(145deg, rgba(255, 244, 230, 0.17) 0%, rgba(255, 244, 230, 0.06) 45%, rgba(255, 244, 230, 0.10) 100%)"
+  ha-card-backdrop-filter: "blur(24px) saturate(180%)"
+  ha-card-border-radius: "28px"
+  ha-card-border-width: "1px"
+  ha-card-border-color: "rgba(255, 240, 222, 0.16)"
+  # Light edge on top, faint reflection below, soft shadow
+  ha-card-box-shadow: "inset 0 1px 0 rgba(255, 248, 238, 0.38), inset 1px 0 0 rgba(255, 248, 238, 0.10), inset 0 -1px 0 rgba(255, 248, 238, 0.08), 0 16px 36px -14px rgba(0, 0, 0, 0.65)"
+
+  # Menus & dialogs: opaque on purpose, so everything stays readable
+  card-background-color: "#251e19"
+  ha-dialog-border-radius: "28px"
+
+  # Badges (chips at the top)
+  ha-badge-border-radius: "999px"
+  ha-badge-size: "44px"
+
+  # Sliders / tile features
+  feature-border-radius: "14px"
+  feature-height: "42px"
+  control-slider-border-radius: "14px"
+
+  # Headings
+  ha-heading-card-title-font-size: "22px"
+  ha-heading-card-title-font-weight: "600"
+  ha-heading-card-subtitle-font-size: "15px"
+
+  # Colors
+  primary-text-color: "#f7f0e8"
+  secondary-text-color: "#bfb2a5"
+  disabled-text-color: "#7d7268"
+  divider-color: "rgba(255, 240, 222, 0.12)"
+  primary-color: "#f5a623"
+  accent-color: "#f5a623"
+  text-primary-color: "#1c1916"
+  state-icon-color: "#c9bbad"
+
+  # Input fields
+  input-fill-color: "rgba(255, 244, 230, 0.08)"
+  input-ink-color: "#f7f0e8"
+  input-label-ink-color: "#bfb2a5"
+
+  # Sidebar & header
+  sidebar-background-color: "#1a1511"
+  sidebar-text-color: "#f7f0e8"
+  sidebar-icon-color: "#bfb2a5"
+  sidebar-selected-text-color: "#f5a623"
+  sidebar-selected-icon-color: "#f5a623"
+  app-header-background-color: "transparent"
+  app-header-text-color: "#f7f0e8"
+
+  # Only "dark" is defined, so Home Assistant always uses its dark
+  # defaults for everything that is not set above.
+  modes:
+    dark:
+      primary-background-color: "#14100d"
