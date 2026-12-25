@@ -57,3 +57,6 @@ Edit these values in `amber_glass.yaml`, then reload the themes. An update throu
 | Background glow | `lovelace-background` |
 
 If an older tablet feels slow, lower the blur or set `ha-card-backdrop-filter` to `none`.
+
+<img width="1612" height="788" alt="Download" src="https://github.com/user-attachments/assets/83d1a91e-99f3-4236-83ad-36b007613a75" />
+
